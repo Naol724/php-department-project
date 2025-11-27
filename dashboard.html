@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="card" style="width: 650px;">
+        <h2>Student Management</h2>
+
+        <input id="full_name" placeholder="Full Name">
+        <input id="department" placeholder="Department">
+        <input id="year" type="number" placeholder="Year Level">
+
+        <button onclick="addStudent()">Add Student</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Year</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="studentsTable"></tbody>
+        </table>
+
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
